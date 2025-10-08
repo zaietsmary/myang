@@ -1,0 +1,14 @@
+<div class="watchlist-page-container">
+  <div class="watchlist">
+    <h2>🎬 Мій Watchlist</h2>
+    <div *ngIf="watchlist.length === 0">
+      <p>Ваш список порожній. Додайте фільми з Home або Movie Detail.</p>
+    </div>
+    <ul>
+      <li *ngFor="let movie of watchlist">
+        {{ movie.title }}
+        <button (click)="removeMovie(movie)">❌</button>
+      </li>
+    </ul>
+  </div>
+</div>

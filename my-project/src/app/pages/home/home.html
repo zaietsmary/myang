@@ -1,0 +1,26 @@
+<h2>Популярні фільми</h2>
+<div *ngIf="movies.length === 0">Завантаження...</div>
+
+<div class="movies-grid">
+  <app-movie-card
+    *ngFor="let movie of movies"
+    [movie]="movie"
+    (showDetails)="showDetails($event)"
+    (addToWatchlist)="addToWatchlist($event)">
+  </app-movie-card>
+</div>
+
+<app-movie-detail
+  *ngIf="selectedMovie"
+  [movie]="selectedMovie"
+  [watchlist]="watchlist"
+  (close)="closeModal()"
+  (addToWatchlist)="addToWatchlist($event)"
+  (removeFromWatchlist)="removeFromWatchlist($event)">
+</app-movie-detail>
+
+<div class="pagination">
+  <button (click)="prevPage()" [disabled]="currentPage === 1">Попередня</button>
+  <span>Сторінка {{ currentPage }}</span>
+  <button (click)="nextPage()">Наступна</button>
+</div>

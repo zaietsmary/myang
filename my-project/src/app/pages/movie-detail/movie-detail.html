@@ -1,0 +1,29 @@
+<div class="modal-overlay" (click)="close.emit()">
+  <div class="modal-content" (click)="$event.stopPropagation()">
+
+    <button class="close-btn" (click)="close.emit()">✖</button>
+
+    <div class="modal-body">
+      <h2>{{ movie.title }}</h2>
+      <p>Рік: {{ movie.release_date | date:'yyyy' }}</p>
+      <p>{{ movie.overview }}</p>
+    </div>
+
+    <div class="modal-actions">
+      <button 
+        *ngIf="!isInWatchlist()" 
+        class="add-watchlist-btn"
+        (click)="addToWatchlist.emit(movie)">
+        ➕ Додати у Watchlist
+      </button>
+
+      <button 
+        *ngIf="isInWatchlist()" 
+        class="remove-watchlist-btn"
+        (click)="removeFromWatchlist.emit(movie)">
+        ❌ Прибрати з Watchlist
+      </button>
+    </div>
+
+  </div>
+</div>

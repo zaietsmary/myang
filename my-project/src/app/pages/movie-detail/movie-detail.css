@@ -1,0 +1,100 @@
+.movie-detail {
+  padding: 16px;
+  background: linear-gradient(135deg, #1c1c1c, #2a2a2a);
+  border-radius: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+  color: #eee;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.movie-detail h2 {
+  margin-bottom: 10px;
+  color: #66ccff;
+  text-align: center;
+}
+
+.movie-detail .movie-actions {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.modal-content .add-watchlist-btn {
+  background: linear-gradient(90deg, #3366ff, #6633ff);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 12px rgba(51, 102, 255, 0.4);
+}
+
+.modal-content .add-watchlist-btn:hover {
+  background: linear-gradient(90deg, #6699ff, #9966ff);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(102, 153, 255, 0.5);
+}
+
+.modal-content .remove-watchlist-btn {
+  background: linear-gradient(90deg, #ff4d4d, #ff1a1a);
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.4);
+}
+
+.modal-content .remove-watchlist-btn:hover {
+  background: linear-gradient(90deg, #ff6666, #ff3333);
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(255, 0, 0, 0.5);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75); 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #1c1c1c, #2a2a2a);
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  position: relative;
+  z-index: 1001;
+  color: #eee;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: transparent;
+  border: none;
+  font-size: 22px;
+  color: #ff66ff; 
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.close-btn:hover {
+  color: #ff99ff;
+}
+

@@ -1,0 +1,91 @@
+.intro {
+  font-weight: bold;
+  color: #66ccff; /* світло-синій */
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+h1 {
+  color: #99ddff; /* світло-синій для заголовку */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #9966ff; /* фіолетовий акцент */
+  margin-top: 20px;
+}
+
+.movies-list {
+  list-style: none;
+  padding: 0;
+}
+
+.details-btn {
+  padding: 6px 12px;
+  background: linear-gradient(90deg, #3366ff, #6633ff);
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.details-btn:hover {
+  background: linear-gradient(90deg, #6699ff, #9966ff);
+  transform: scale(1.05);
+}
+
+.extra-text {
+  margin-top: 20px;
+  font-style: italic;
+  color: #aaa;
+}
+
+.movies-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;               
+  justify-content: center; 
+  padding: 0 16px;         
+  box-sizing: border-box;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.pagination button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  background: linear-gradient(90deg, #3366ff, #6633ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.pagination button:hover {
+  background: linear-gradient(90deg, #6699ff, #9966ff);
+  transform: scale(1.05);
+}
+
+.pagination button:disabled {
+  background-color: #222;        
+  color: #777;            
+  cursor: not-allowed;
+  box-shadow: none;          
+  transform: none;             
+  opacity: 0.6;                 
+}
+
+h1, h2, h3 {
+  text-align: center;
+  margin-bottom: 5px;
+}

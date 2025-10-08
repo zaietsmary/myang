@@ -1,0 +1,11 @@
+<div class="movie-card">
+  <img [src]="'https://image.tmdb.org/t/p/w200' + movie.poster_path" alt="{{ movie.title }}">
+  <h3>{{ movie.title }}</h3>
+  <p>{{ movie.release_date | date:'yyyy' }}</p>
+  <div class="buttons">
+    <button (click)="showDetails.emit(movie)">Деталі</button>
+<button class="watchlist" (click)="addToWatchlist.emit(movie)">
+  ➕ Watchlist
+</button>
+  </div>
+</div>
