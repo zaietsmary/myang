@@ -17,7 +17,7 @@ export interface MovieResponse {
   providedIn: 'root'
 })
 export class MovieService {
-  private apiKey = '1eb7144d9e27cc2e4702d478341518da';
+  private apiKey = 'secretkey';
   private apiUrl = 'https://api.themoviedb.org/3';
 
   constructor(private http: HttpClient) {}
